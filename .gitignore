@@ -1,0 +1,21 @@
+# 构建产物
+build/
+out/
+
+# 签名密钥：绝不能入库
+keystore.jks
+*.jks
+*.keystore
+keystore.properties
+
+# 测试输出
+test/
+*.idsig
+
+# Python
+__pycache__/
+*.pyc
+
+# 系统
+.DS_Store
+Thumbs.db
