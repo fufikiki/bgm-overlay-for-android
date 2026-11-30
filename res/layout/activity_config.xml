@@ -72,7 +72,7 @@
             <TextView
                 style="@style/Hint"
                 android:layout_marginTop="4dp"
-                android:text="默认配置是给 CFM 生化模式做的：猎手变身进度条、英雄选择界面、几位英雄的技能、新对局抽奖。\n换游戏或换模式，点「＋特征」自己重框。" />
+                android:text="⚠ 默认配置不要直接用。模板是按作者那台手机的分辨率采的，换台机器就对不上。\n自动识别要自己截一帧、自己框，框的是你自己机上那几个固定画面。" />
 
             <Button
                 android:id="@+id/btn_auth"
@@ -139,7 +139,7 @@
                 android:layout_height="42dp"
                 android:layout_marginTop="4dp"
                 android:background="@drawable/btn_ghost"
-                android:text="载入默认规则（佣兵 / 猎手 / 英雄 / 幽灵）"
+                android:text="载入示例规则（分辨率不同就不准，建议自己框）"
                 android:textAllCaps="false"
                 android:textColor="@color/text"
                 android:textSize="13sp" />

@@ -125,12 +125,9 @@ public final class TrackStore {
             }
         } catch (Throwable ignored) {
         }
-        // 第一次打开、还没有任何规则时，铺上内置的四条
-        if (out.isEmpty() && !sp(c).getBoolean("defaults_seeded", false)) {
-            out = DefaultRules.build();
-            saveRules(c, out);
-            sp(c).edit().putBoolean("defaults_seeded", true).apply();
-        }
+        // 不再自动铺内置规则：那些模板是按作者那台机器的分辨率采出来的，
+        // 换台手机、换个分辨率就对不上。自动铺上去只会让人以为"识别不准"。
+        // 想试示例的人自己去点配置页的「载入示例规则」。
         return out;
     }
 
