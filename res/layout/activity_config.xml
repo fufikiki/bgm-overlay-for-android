@@ -72,7 +72,7 @@
             <TextView
                 style="@style/Hint"
                 android:layout_marginTop="4dp"
-                android:text="默认三条只看右上装备槽和底部技能位，开箱能用。\n角色的头像框各不相同，所以不内置——点「＋特征」自己截一帧框上去，认得更准。" />
+                android:text="默认配置是给 CFM 生化模式做的：猎手变身进度条、英雄选择界面、几位英雄的技能、新对局抽奖。\n换游戏或换模式，点「＋特征」自己重框。" />
 
             <Button
                 android:id="@+id/btn_auth"
@@ -231,7 +231,7 @@
             <TextView
                 style="@style/Hint"
                 android:layout_marginTop="6dp"
-                android:text="未锁定时：单指拖动、双指捏合改大小、长按切换锁定。\n横屏和竖屏各记一套位置，转过来不会乱跑。" />
+                android:text="单指拖动改位置，长按切换锁定。大小用上面的滑块统一调。\n横屏和竖屏各记一套位置，转过来不会乱跑。" />
         </LinearLayout>
 
         <LinearLayout

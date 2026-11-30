@@ -1,7 +1,7 @@
 """不用 Gradle 的 Android 打包脚本：aapt2 -> javac -> d8 -> zipalign -> apksigner。
 
 用法：
-    python build.py            # 完整构建，产物在 out/BGMOverlay-1.5.1.apk
+    python build.py            # 完整构建，产物在 out/BGMOverlay-1.5.2.apk
     python build.py --clean    # 先清 build/
 """
 import glob
@@ -34,7 +34,7 @@ OUT = os.path.join(ROOT, "out")
 KEYSTORE = os.path.join(ROOT, "keystore.jks")
 KEY_ALIAS = "bgmkey"
 KEY_PASS = os.environ.get("BGM_KEY_PASS", "bgm12345")
-APK_NAME = "BGMOverlay-1.5.1.apk"
+APK_NAME = "BGMOverlay-1.5.2.apk"
 
 AAPT2 = os.path.join(BUILD_TOOLS, "aapt2.exe")
 D8 = os.path.join(BUILD_TOOLS, "d8.bat")

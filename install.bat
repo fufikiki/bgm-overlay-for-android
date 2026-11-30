@@ -2,7 +2,7 @@
 chcp 65001 >nul
 cd /d "%~dp0"
 set ADB=%~dp0..\_tools\Android\Sdk\platform-tools\adb.exe
-set APK=%~dp0out\BGMOverlay-1.5.1.apk
+set APK=%~dp0out\BGMOverlay-1.5.2.apk
 
 if not exist "%APK%" (
     echo 还没有 APK，先跑 build.bat

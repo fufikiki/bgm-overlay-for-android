@@ -13,6 +13,6 @@ if errorlevel 1 (
 )
 echo.
 echo 产物：
-echo   %~dp0out\BGMOverlay-1.5.1.apk
+echo   %~dp0out\BGMOverlay-1.5.2.apk
 echo.
 pause
